@@ -1,0 +1,18 @@
+# OpenRewrite helper file - lists recommended recipes for migrating to Spring Boot 3.5
+# This file is informational and can be used by the rewrite plugin when running locally.
+# It does not apply changes by itself.
+
+---
+# Recipe manifest (OpenRewrite)
+# - When you run OpenRewrite locally, use the mvn command shown below to run the listed recipe(s)
+# Example command to run locally (preview/report mode):
+# mvn org.openrewrite:rewrite-maven-plugin:4.38.0:run -DactiveRecipes=org.openrewrite.java.spring.boot.UpgradeSpringBoot_3_5 -Drewrite.autoApply=false
+
+recipeList:
+  - org.openrewrite.java.spring.boot.UpgradeSpringBoot_3_5
+
+notes: |
+  - The recommended recipe above will attempt safe, automated changes for Spring Boot 3.5.
+  - We intentionally set rewrite.autoApply=false in the example command so you can review changes before applying.
+  - If the rewrite plugin fails to resolve in your environment, run the command manually on your machine where Maven can download plugins.
+  - If you'd like, I can try additional plugin coordinates here, but local execution is usually more reliable.
